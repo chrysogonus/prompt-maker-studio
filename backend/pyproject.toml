@@ -13,22 +13,22 @@ license = "Apache-2.0"
 authors = [{ name = "Christopher Filsinger" }]
 requires-python = ">=3.12"
 dependencies = [
-    "fastapi==0.156.8",
-    "uvicorn==0.54.0",
-    "sqlalchemy==2.1.5",
-    "pydantic[email]==2.14.1",
+    "fastapi==0.165.0",
+    "uvicorn==0.55.0",
+    "sqlalchemy==2.1.9",
+    "pydantic[email]==2.14.4",
     "bcrypt==5.0.0",
     "PyJWT==2.15.1",
-    "openai==3.35.1",
+    "openai==3.60.0",
     "slowapi==0.1.10",
     "limits==5.8.0",
     "prometheus-fastapi-instrumentator==8.1.0",
-    "starlette==1.9.0",
+    "starlette==1.10.0",
     "cryptography==50.0.2",
-    "msgpack==1.2.3",
-    "httpx==0.28.1",
+    "msgpack==1.2.4",
+    "httpx==0.29.0",
     # Shared by the provider SDK/custom transport and Starlette's TestClient.
-    "httpx2==2.16.0",
+    "httpx2==2.16.2",
     "mcp==2.3.0",
 ]
 
@@ -39,13 +39,13 @@ Issues = "https://github.com/chrysogonus/prompt-maker-studio/issues"
 
 [project.optional-dependencies]
 dev = [
-    "pytest==9.1.1",
-    "pytest-asyncio==1.4.0",
+    "pytest==9.2.0",
+    "pytest-asyncio==1.5.0",
     "pytest-cov==7.1.0",
-    "ruff==0.17.1",
+    "ruff==0.17.6",
     "bandit[toml]==1.9.4",
     "pip-audit==2.10.1",
-    "pip-tools==7.6.2",
+    "pip-tools==7.7.0",
 ]
 
 [tool.setuptools.packages.find]
